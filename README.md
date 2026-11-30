@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="./assets/profile-wave-motion.svg" width="100%" height="42" alt="" />
-</p>
-
-<h1 align="center">Yuri Sampaio Ferreira</h1>
+<h1 align="center">
+  <img src="./assets/profile-name-wave.svg" width="100%" alt="Yuri Sampaio Ferreira" />
+</h1>
 
 <p align="center"><strong>Desenvolvimento de Sistemas</strong> · Interesse em cibersegurança</p>
 
@@ -11,9 +9,10 @@
 </p>
 
 <details align="center">
-<summary>Copiar frase</summary>
+<summary>Copiar nome e frase</summary>
 
 ```text
+Yuri Sampaio Ferreira
 Building solutions. Learning continuously. Thinking securely.
 ```
 
