@@ -26,7 +26,7 @@ Sou o **Yuri**, estudante de **Desenvolvimento de Sistemas**, com interesse em *
 
 ## Kivo Digital
 
-Trabalho na **Kivo Digital** com [Paulo Gabriel](https://github.com/pgabriel-dev). A Kivo cria soluções digitais para pequenos negócios:
+Trabalho na **Kivo Digital** com mais dois amigos, criando soluções digitais para negócios.
 
 - **Sites e landing pages** para apresentar empresas, cardápios e catálogos.
 - **Plaquinhas NFC** para facilitar o acesso a contatos, links e avaliações.
