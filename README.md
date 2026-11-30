@@ -44,14 +44,14 @@ Sou o **Yuri**, estudante de **Desenvolvimento de Sistemas**, com interesse em *
 ## Tecnologias
 
 <p>
-  <img src="./assets/icons/HTML.svg" width="42" height="42" alt="HTML" />
-  <img src="./assets/icons/CSS.svg" width="42" height="42" alt="CSS" />
-  <img src="./assets/icons/JavaScript.svg" width="42" height="42" alt="JavaScript" />
-  <img src="./assets/icons/Python-Dark.svg" width="42" height="42" alt="Python" />
-  <img src="./assets/icons/MySQL-Dark.svg" width="42" height="42" alt="MySQL" />
-  <img src="./assets/icons/Git.svg" width="42" height="42" alt="Git" />
-  <img src="./assets/icons/Github-Dark.svg" width="42" height="42" alt="GitHub" />
-  <img src="./assets/icons/VSCode-Dark.svg" width="42" height="42" alt="VS Code" />
+  <img src="./assets/icons/HTML.svg" width="34" height="34" alt="HTML" />
+  <img src="./assets/icons/CSS.svg" width="34" height="34" alt="CSS" />
+  <img src="./assets/icons/JavaScript.svg" width="34" height="34" alt="JavaScript" />
+  <img src="./assets/icons/Python-Dark.svg" width="34" height="34" alt="Python" />
+  <img src="./assets/icons/MySQL-Dark.svg" width="34" height="34" alt="MySQL" />
+  <img src="./assets/icons/Git.svg" width="34" height="34" alt="Git" />
+  <img src="./assets/icons/Github-Dark.svg" width="34" height="34" alt="GitHub" />
+  <img src="./assets/icons/VSCode-Dark.svg" width="34" height="34" alt="VS Code" />
 </p>
 
 - **Desenvolvimento:** HTML, CSS, JavaScript e Python.
@@ -71,7 +71,7 @@ Sou o **Yuri**, estudante de **Desenvolvimento de Sistemas**, com interesse em *
 **Minha trilha:** Lógica → Desenvolvimento web → Dados → Python → Projetos → Engenharia de Software e cibersegurança.
 
 <p align="center">
-  <img src="./assets/learning.svg" width="640" alt="Meu ciclo de aprendizado: estudar, construir, testar, revisar, documentar e melhorar." />
+  <img src="./assets/learning.svg" width="520" alt="Meu ciclo de aprendizado: estudar, construir, testar, revisar, documentar e melhorar." />
 </p>
 
 ### Meu objetivo
@@ -81,12 +81,12 @@ Construir uma base sólida em Engenharia de Software e usar essa base para plane
 ## Contato
 
 <p align="center">
-  <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/Instagram.svg" width="42" height="42" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/Instagram.svg" width="34" height="34" alt="Instagram" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/yurisampaio1905/"><img src="./assets/icons/LinkedIn.svg" width="42" height="42" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/yurisampaio1905/"><img src="./assets/icons/LinkedIn.svg" width="34" height="34" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/Yuri-Dev1905"><img src="./assets/icons/Github-Dark.svg" width="42" height="42" alt="GitHub" /></a>
+  <a href="https://github.com/Yuri-Dev1905"><img src="./assets/icons/Github-Dark.svg" width="34" height="34" alt="GitHub" /></a>
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=2100&amp;pause=900&amp;color=76EDB9&amp;background=071611&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=55&amp;repeat=true&amp;lines=Aprender%2C%20criar%20e%20evoluir%3BDa%20ideia%20ao%20c%C3%B3digo%3BUm%20projeto%20de%20cada%20vez" width="720" alt="Aprender, criar e evoluir. Da ideia ao código. Um projeto de cada vez." />
+  <sub>Da ideia ao código, um projeto de cada vez.</sub>
 </p>
