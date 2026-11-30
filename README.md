@@ -1,28 +1,29 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" width="900" alt="Yuri Sampaio Ferreira, estudante de Desenvolvimento de Sistemas com foco em cibersegurança." />
-</p>
+<img align="right" src="./assets/skull-ascii.svg" width="118" alt="Caveira em ASCII formada por zeros, uns e símbolos." />
 
-<p align="center">
-  <strong>
-    <a href="#sobre-mim">Sobre mim</a> ·
-    <a href="#kivo-digital">Kivo Digital</a> ·
-    <a href="#projetos">Projetos</a> ·
-    <a href="#tecnologias">Tecnologias</a> ·
-    <a href="#aprendizado">Aprendizado</a> ·
-    <a href="#contato">Contato</a>
-  </strong>
-</p>
+# Yuri Sampaio Ferreira
 
-## Sobre mim
+Estudo **Desenvolvimento de Sistemas** e meu foco atual é **cibersegurança**, em especial segurança de aplicações. Quero aplicar o que aprendo para escrever código mais seguro, testar aplicações e documentar meus projetos.
 
-Sou o **Yuri**, estudante de **Desenvolvimento de Sistemas**, com interesse em **Engenharia de Software** e foco atual em **cibersegurança**. Quero entender como os sistemas funcionam por dentro e aplicar o que aprendo para criar aplicações seguras, testar meu código e documentar meus projetos.
+**Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Brasil.
 
-| Formação | Informação |
+## Projetos
+
+- **[Cadastro de vagas com Python e SQLite](https://github.com/Yuri-Dev1905/Atividade_ACBr_CRUD_de_vagas_com_SQLite_puro)** — CRUD no terminal com testes automatizados. O projeto usa consultas parametrizadas para manter os dados de entrada separados dos comandos SQL.
+- **[Relatório ACBr](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri)** — documentação de uma atividade acadêmica, com o [relatório em PDF](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri/blob/main/relatorio-ACBR.pdf).
+
+<details>
+<summary>Ideias para desenvolver</summary>
+
+| Ideia | O que quero praticar |
 | :--- | :--- |
-| **País** | Brasil |
-| **Instituição** | Centro Paula Souza |
-| **Escola** | ETEC Vereador Valdivino Marcusso |
-| **Curso** | Desenvolvimento de Sistemas |
+| **Portfólio pessoal** | Páginas responsivas e apresentação dos meus trabalhos. |
+| **Quiz interativo** | Lógica, eventos e pontuação com JavaScript. |
+| **Sistema de cadastro** | Validação e organização de dados. |
+| **Programas em Python** | Funções e resolução de tarefas simples. |
+
+</details>
+
+[Explorar meus repositórios](https://github.com/Yuri-Dev1905?tab=repositories)
 
 ## Kivo Digital
 
@@ -34,70 +35,23 @@ Trabalho na **Kivo Digital** com mais dois amigos, criando soluções digitais p
 
 [Acompanhar a Kivo Digital](https://www.instagram.com/kivodigital_/)
 
-## Projetos
-
-### Em destaque
-
-- **[Cadastro de vagas com Python e SQLite](https://github.com/Yuri-Dev1905/Atividade_ACBr_CRUD_de_vagas_com_SQLite_puro)** — CRUD no terminal com testes automatizados. O projeto usa consultas parametrizadas para manter os dados de entrada separados dos comandos SQL.
-- **[Relatório ACBr](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri)** — documentação de uma atividade acadêmica, com o [relatório em PDF](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri/blob/main/relatorio-ACBR.pdf).
-
-### Ideias para desenvolver
-
-| Ideia | O que quero praticar |
-| :--- | :--- |
-| **Portfólio pessoal** | Páginas responsivas e apresentação dos meus trabalhos. |
-| **Quiz interativo** | Lógica, eventos e pontuação com JavaScript. |
-| **Sistema de cadastro** | Validação e organização de dados. |
-| **Programas em Python** | Funções e resolução de tarefas simples. |
-
-**[Explorar meus repositórios →](https://github.com/Yuri-Dev1905?tab=repositories)**
-
 ## Tecnologias
 
-<p>
-  <img src="./assets/icons/HTML.svg" width="34" height="34" alt="HTML" />
-  <img src="./assets/icons/CSS.svg" width="34" height="34" alt="CSS" />
-  <img src="./assets/icons/JavaScript.svg" width="34" height="34" alt="JavaScript" />
-  <img src="./assets/icons/Python-Dark.svg" width="34" height="34" alt="Python" />
-  <img src="./assets/icons/MySQL-Dark.svg" width="34" height="34" alt="MySQL" />
-  <img src="./assets/icons/Git.svg" width="34" height="34" alt="Git" />
-  <img src="./assets/icons/Github-Dark.svg" width="34" height="34" alt="GitHub" />
-  <img src="./assets/icons/VSCode-Dark.svg" width="34" height="34" alt="VS Code" />
-</p>
-
-- **Desenvolvimento:** HTML, CSS, JavaScript e Python.
-- **Banco de dados:** SQL, MySQL e SQLite.
-- **Ferramentas:** Git, GitHub e VS Code.
+| Área | Tecnologias |
+| --- | --- |
+| Desenvolvimento | Python, HTML, CSS e JavaScript |
+| Banco de dados | SQL, SQLite e MySQL |
+| Ferramentas | Git, GitHub e VS Code |
 
 ## Aprendizado
 
-### O que quero aprofundar
+- **Segurança web** — validação de entradas, autenticação e controle de acesso.
+- **Redes e Linux** — fundamentos de TCP/IP, permissões e leitura de logs.
+- **Python** — automação, análise de logs e prática de lógica.
+- **Desenvolvimento web e dados** — interações em JavaScript, modelagem e consultas SQL.
 
-- **Segurança web:** validação de entradas, autenticação e controle de acesso.
-- **Redes e Linux:** fundamentos de TCP/IP, permissões e leitura de logs.
-- **Python:** escrever pequenos programas para praticar lógica, automação e análise de logs.
-- **JavaScript e web:** criar interações e desenvolver aplicações mais completas.
-- **Dados:** praticar modelagem, relacionamentos e consultas SQL.
-
-**Minha trilha:** Lógica → Desenvolvimento web → Dados → Python → Projetos → Engenharia de Software e cibersegurança.
-
-<p align="center">
-  <img src="./assets/learning.svg" width="520" alt="Meu ciclo de aprendizado: estudar, construir, testar, revisar, documentar e melhorar." />
-</p>
-
-### Meu objetivo
-
-Construir uma base sólida em Engenharia de Software e usar essa base para planejar, desenvolver, testar e melhorar sistemas com segurança desde o início.
+Minha trilha vai de lógica, web e dados a projetos em Python, Engenharia de Software e cibersegurança. Busco construir uma base para planejar, desenvolver, testar e melhorar sistemas. Na prática, estudo, implemento, testo, reviso e documento o que construo.
 
 ## Contato
 
-<p align="center">
-  <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/Instagram.svg" width="34" height="34" alt="Instagram" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/yurisampaio1905/"><img src="./assets/icons/LinkedIn.svg" width="34" height="34" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://github.com/Yuri-Dev1905"><img src="./assets/icons/Github-Dark.svg" width="34" height="34" alt="GitHub" /></a>
-</p>
-<p align="center">
-  <sub>Da ideia ao código, um projeto de cada vez.</sub>
-</p>
+[LinkedIn](https://www.linkedin.com/in/yurisampaio1905/) · [Instagram](https://www.instagram.com/yuri.xdk/) · [GitHub](https://github.com/Yuri-Dev1905)
