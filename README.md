@@ -1,74 +1,176 @@
-<h1 align="center">
-  <img src="./assets/profile-wave.svg" width="100%" alt="Yuri Sampaio Ferreira. Software Development · Cybersecurity Studies." />
-</h1>
+<p align="center">
+  <img src="./assets/profile-wave-motion.svg" width="100%" height="42" alt="" />
+</p>
 
-<p align="center">Desenvolvimento de Sistemas · <strong>Interesse em cibersegurança</strong></p>
+<h1 align="center">Yuri Sampaio Ferreira</h1>
+
+<p align="center"><strong>Desenvolvimento de Sistemas</strong> · Interesse em cibersegurança</p>
+
+<p align="center">Building solutions. Learning continuously. Thinking securely.</p>
 
 <p align="center">
-  <a href="#projetos">Projetos</a> ·
-  <a href="#kivo-digital">Kivo Digital</a> ·
-  <a href="#contato">Contato</a>
+  <a href="#03-featured-projects">Projetos</a> ·
+  <a href="#04-cybersecurity-roadmap">Trilha de estudos</a> ·
+  <a href="#05-kivo-digital">Kivo Digital</a> ·
+  <a href="#07-contato">Contato</a>
 </p>
 
-## Sobre mim
+## 01. About me
 
-Sou estudante de **Desenvolvimento de Sistemas** e quero dar mais atenção à **cibersegurança** nos meus próximos estudos, especialmente à segurança de aplicações. Nos meus projetos, pratico programação, testes e documentação.
+Sou estudante de **Desenvolvimento de Sistemas**, com interesse em engenharia de software, cibersegurança e criação de soluções digitais.
 
-**Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Boituva-SP, Brasil.
+Acredito que desenvolver software vai além de escrever código: é construir soluções úteis, confiáveis e seguras.
 
-## Tecnologias e ferramentas
+Atualmente, estou consolidando meus conhecimentos em programação, bancos de dados e desenvolvimento web, enquanto exploro os fundamentos da segurança de aplicações.
+
+```yaml
+name: Yuri Sampaio Ferreira
+education: Desenvolvimento de Sistemas
+institution: ETEC Vereador Valdivino Marcusso
+interests:
+  - Software Development
+  - Cybersecurity
+  - Web Development
+project: Kivo Digital
+status: Always learning
+```
+
+---
+
+## 02. Tech Stack
+
+### Languages & Web Development
 
 <p>
-  <img src="./assets/icons/Python-Dark.svg" width="27" height="27" alt="Python" />
-  <img src="./assets/icons/HTML.svg" width="27" height="27" alt="HTML" />
-  <img src="./assets/icons/CSS.svg" width="27" height="27" alt="CSS" />
-  <img src="./assets/icons/JavaScript.svg" width="27" height="27" alt="JavaScript" />
-  <img src="./assets/icons/MySQL-Dark.svg" width="27" height="27" alt="MySQL" />
-  <img src="./assets/icons/Git.svg" width="27" height="27" alt="Git" />
-  <img src="./assets/icons/Github-Dark.svg" width="27" height="27" alt="GitHub" />
-  <img src="./assets/icons/VSCode-Dark.svg" width="27" height="27" alt="VS Code" />
+  <img src="./assets/icons/Python-Dark.svg" width="29" height="29" alt="Python" />
+  <img src="./assets/icons/HTML.svg" width="29" height="29" alt="HTML" />
+  <img src="./assets/icons/CSS.svg" width="29" height="29" alt="CSS" />
+  <img src="./assets/icons/JavaScript.svg" width="29" height="29" alt="JavaScript" />
 </p>
 
+Python · HTML · CSS · JavaScript
 
-## Projetos
+### Databases
 
-- **[Cadastro de vagas com Python e SQLite](https://github.com/Yuri-Dev1905/Atividade_ACBr_CRUD_de_vagas_com_SQLite_puro)** — CRUD no terminal com testes automatizados. O projeto usa consultas parametrizadas para manter os dados de entrada separados dos comandos SQL.
-- **[Relatório ACBr](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri)** — documentação de uma atividade acadêmica, com o [relatório em PDF](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri/blob/main/relatorio-ACBR.pdf).
+<p>
+  <img src="./assets/icons/MySQL-Dark.svg" width="29" height="29" alt="MySQL" />
+</p>
+
+MySQL · SQLite
+
+### Development Tools
+
+<p>
+  <img src="./assets/icons/Git.svg" width="29" height="29" alt="Git" />
+  <img src="./assets/icons/Github-Dark.svg" width="29" height="29" alt="GitHub" />
+  <img src="./assets/icons/VSCode-Dark.svg" width="29" height="29" alt="VS Code" />
+</p>
+
+Git · GitHub · VS Code
+
+---
+
+## 03. Featured Projects
+
+### Cadastro de vagas
+
+Sistema de cadastro e gerenciamento de vagas desenvolvido em Python, utilizando SQLite para armazenamento de dados.
+
+**Principais características:**
+
+- Operações de cadastro, consulta, edição e exclusão.
+- Testes automatizados.
+- Consultas SQL parametrizadas.
+- Organização e documentação do código.
+
+**Tecnologias:** Python e SQLite.
+
+[Ver repositório](https://github.com/Yuri-Dev1905/Atividade_ACBr_CRUD_de_vagas_com_SQLite_puro)
+
+### Relatório ACBr
+
+Documentação técnica desenvolvida durante uma atividade acadêmica, com foco na organização e apresentação de informações.
+
+[Ver repositório](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri) · [Ver relatório em PDF](https://github.com/Yuri-Dev1905/relatorio-ACBr-yuri/blob/main/relatorio-ACBR.pdf)
 
 <details>
-<summary>Ideias para desenvolver</summary>
+  <summary><b>Próximos projetos</b></summary>
 
-| Ideia | O que quero praticar |
-| :--- | :--- |
-| **Portfólio pessoal** | Páginas responsivas e apresentação dos meus trabalhos. |
-| **Quiz interativo** | Lógica, eventos e pontuação com JavaScript. |
-| **Sistema de cadastro** | Validação e organização de dados. |
-| **Programas em Python** | Funções e resolução de tarefas simples. |
+  <br/>
+
+  | Projeto | Objetivo |
+  | :--- | :--- |
+  | Portfólio pessoal | Desenvolvimento web responsivo |
+  | Quiz interativo | Lógica e manipulação de eventos |
+  | Sistema de cadastro | Validação e organização de dados |
+  | Scripts em Python | Automação de tarefas |
 
 </details>
 
-[Explorar meus repositórios](https://github.com/Yuri-Dev1905?tab=repositories)
+---
 
-## Kivo Digital
+## 04. Cybersecurity Roadmap
 
-Trabalho na **Kivo Digital** com mais dois amigos, criando soluções digitais para negócios.
+Minha trilha de aprendizado em segurança da informação e desenvolvimento seguro.
 
-- **Sites e landing pages** para apresentar empresas, cardápios e catálogos.
-- **Plaquinhas NFC** para facilitar o acesso a contatos, links e avaliações.
-- **Sistemas simples** para rotinas como cadastro, agendamento e relatórios.
+| Área | Objetivo de aprendizado |
+| :--- | :--- |
+| Networking | Fundamentos de TCP/IP e protocolos |
+| Linux | Terminal, permissões e análise de logs |
+| Web Security | Vulnerabilidades em aplicações web |
+| Authentication | Autenticação e controle de acesso |
+| Python | Automação e análise de logs |
+| Secure Development | Boas práticas de desenvolvimento seguro |
 
-[Acompanhar a Kivo Digital](https://www.instagram.com/kivodigital_/)
+```text
+FOUNDATIONS
+    |
+    +-- Networking
+    +-- Linux
+    |
+APPLICATION SECURITY
+    |
+    +-- Web vulnerabilities
+    +-- Authentication
+    +-- Input validation
+    |
+SECURE DEVELOPMENT
+    |
+    +-- Testing
+    +-- Automation
+    +-- Continuous learning
+```
 
-## O que quero aprofundar
+> Security is not a feature. It is a mindset.
 
-- **Segurança web** — validação de entradas, autenticação e controle de acesso.
-- **Redes e Linux** — fundamentos de TCP/IP, permissões e leitura de logs.
-- **Python** — automação, análise de logs e prática de lógica.
-- **Desenvolvimento web e dados** — interações em JavaScript, modelagem e consultas SQL.
+---
 
-Quero consolidar minha base em Engenharia de Software e aplicar segurança desde o início de cada projeto.
+## 05. Kivo Digital
 
-## Contato
+A **Kivo Digital** é uma iniciativa desenvolvida em parceria com outros dois amigos, com o objetivo de aproximar tecnologia e negócios por meio de soluções digitais.
+
+### O que desenvolvemos
+
+| Solução | Aplicação |
+| :--- | :--- |
+| Websites | Presença digital para empresas |
+| Landing Pages | Apresentação de produtos e serviços |
+| NFC | Acesso inteligente a contatos, links e avaliações |
+| Sistemas | Cadastros, agendamentos e relatórios |
+
+[Conheça a Kivo Digital](https://www.instagram.com/kivodigital_/)
+
+---
+
+## 06. Atividade no GitHub
+
+[Ver contribuições recentes](https://github.com/Yuri-Dev1905#contribution-activity) · [Explorar repositórios](https://github.com/Yuri-Dev1905?tab=repositories)
+
+---
+
+## 07. Contato
+
+Estou aberto a trocar conhecimentos e colaborar em projetos de desenvolvimento.
 
 <p>
   <a href="https://www.linkedin.com/in/yurisampaio1905/"><img src="./assets/icons/linkedin-mono.svg" width="91" height="32" alt="LinkedIn" /></a>
@@ -76,5 +178,4 @@ Quero consolidar minha base em Engenharia de Software e aplicar segurança desde
   <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/instagram-mono.svg" width="101" height="32" alt="Instagram" /></a>
   &nbsp;
   <a href="mailto:yurisampaioferreira2010@gmail.com"><img src="./assets/icons/gmail-mono.svg" width="79" height="32" alt="Gmail" /></a>
-  &nbsp;
 </p>
