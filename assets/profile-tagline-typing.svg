@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="30" viewBox="0 0 630 30" role="img" aria-labelledby="title">
+  <title id="title">Building solutions. Learning continuously. Thinking securely.</title>
+  <style>
+    .tagline, .cursor { fill: #07516b; }
+    .cursor { display: none; }
+    @media (prefers-color-scheme: dark) {
+      .tagline, .cursor { fill: #7ddff6; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .tagline { animation: type 9s steps(61, end) infinite; }
+      .cursor {
+        display: inline;
+        animation: move 9s steps(61, end) infinite, blink .85s step-end infinite;
+      }
+    }
+    @keyframes type {
+      0%, 4% { clip-path: inset(0 100% 0 0); }
+      43%, 100% { clip-path: inset(0); }
+    }
+    @keyframes move {
+      0%, 4% { transform: translateX(0); }
+      43%, 100% { transform: translateX(600px); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <text class="tagline" x="12" y="21" font-family="Consolas, Menlo, monospace" font-size="16" textLength="600" lengthAdjust="spacingAndGlyphs">Building solutions. Learning continuously. Thinking securely.</text>
+  <rect class="cursor" x="13" y="8" width="2" height="16" rx="1"/>
+</svg>
