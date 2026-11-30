@@ -8,15 +8,6 @@
   <img src="./assets/profile-tagline-typing.svg" width="630" alt="Building solutions. Learning continuously. Thinking securely." />
 </p>
 
-<details align="center">
-<summary>Copiar nome e frase</summary>
-
-```text
-Yuri Sampaio Ferreira
-Building solutions. Learning continuously. Thinking securely.
-```
-
-</details>
 
 <p align="center">
   <a href="#03-featured-projects">Projetos</a> ·
