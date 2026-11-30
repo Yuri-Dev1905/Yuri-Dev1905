@@ -164,7 +164,7 @@ A **Kivo Digital** é uma iniciativa desenvolvida em parceria com outros dois am
 
 ## 06. Atividade no GitHub
 
-[Ver contribuições recentes](https://github.com/Yuri-Dev1905#contribution-activity) · [Explorar repositórios](https://github.com/Yuri-Dev1905?tab=repositories)
+[Ver contribuições recentes](https://github.com/Yuri-Dev1905#js-contribution-activity) · [Explorar repositórios](https://github.com/Yuri-Dev1905?tab=repositories)
 
 ---
 
