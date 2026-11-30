@@ -12,7 +12,7 @@
 
 Sou estudante de **Desenvolvimento de Sistemas**. Nos meus projetos, pratico desenvolvimento seguro, testes automatizados e documentação.
 
-**Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Brasil.
+**Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Boituva-SP, Brasil.
 
 ## Tecnologias e ferramentas
 
