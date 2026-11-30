@@ -6,7 +6,18 @@
 
 <p align="center"><strong>Desenvolvimento de Sistemas</strong> · Interesse em cibersegurança</p>
 
-<p align="center">Building solutions. Learning continuously. Thinking securely.</p>
+<p align="center">
+  <img src="./assets/profile-tagline-typing.svg" width="630" alt="Building solutions. Learning continuously. Thinking securely." />
+</p>
+
+<details align="center">
+<summary>Copiar frase</summary>
+
+```text
+Building solutions. Learning continuously. Thinking securely.
+```
+
+</details>
 
 <p align="center">
   <a href="#03-featured-projects">Projetos</a> ·
