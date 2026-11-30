@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="242" viewBox="0 0 900 242" role="img" aria-labelledby="title description">
+  <title id="title">Yuri Sampaio Ferreira — Desenvolvimento de Sistemas e cibersegurança</title>
+  <desc id="description">Uma janela de terminal em tons de azul e grafite, com uma breve animação de digitação.</desc>
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#162337"/>
+      <stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#87bbdf" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#87bbdf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: Consolas, "Liberation Mono", monospace; }
+    @media (prefers-reduced-motion: no-preference) {
+      .output { animation: type 1.6s steps(25, end) .2s both; }
+      .cursor { animation: blink .85s step-end 3; }
+    }
+    @keyframes type {
+      from { clip-path: inset(0 100% 0 0); }
+      to { clip-path: inset(0); }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: .8; }
+      50% { opacity: .2; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="240" rx="16" fill="url(#surface)" stroke="#354861"/>
+  <path d="M22 1H562" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M2 49H898" stroke="#2b3b50"/>
+  <circle cx="29" cy="25" r="3.6" fill="#7498b7"/>
+  <circle cx="43" cy="25" r="3.6" fill="#546c86"/>
+  <circle cx="57" cy="25" r="3.6" fill="#394e66"/>
+  <text class="mono" x="450" y="31" text-anchor="middle" fill="#aabbd0" font-size="17">yuri-dev1905 / perfil</text>
+
+  <text x="42" y="114" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="51" font-weight="700">Yuri Sampaio Ferreira</text>
+  <text x="45" y="151" fill="#bdcce0" font-family="Segoe UI, Arial, sans-serif" font-size="24">Desenvolvimento de Sistemas · Cibersegurança</text>
+
+  <rect x="44" y="175" width="812" height="43" rx="7" fill="#0c131e" stroke="#30435a"/>
+  <g class="mono" font-size="21">
+    <text x="60" y="203" fill="#9dc8e8" font-weight="700">$ foco</text>
+    <text x="150" y="202" fill="#849ab4">→</text>
+    <text class="output" x="181" y="203" fill="#d8e7f6">Segurança de aplicações</text>
+  </g>
+  <rect class="cursor" x="829" y="187" width="7" height="17" rx="1" fill="#9dc8e8" opacity=".8"/>
+</svg>
