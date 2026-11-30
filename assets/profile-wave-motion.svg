@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="42" viewBox="0 0 1000 42">
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#164e63" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#127d9d"/>
+      <stop offset="1" stop-color="#00d9ff" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#00d9ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7eeaff"/>
+      <stop offset="1" stop-color="#00d9ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="shape">
+      <path d="M0 8C175 26 291 28 452 15S776-2 1000 15V27C807 14 663 18 492 29S171 38 0 20Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sweep { display: none; }
+    @media (prefers-reduced-motion: no-preference) {
+      .sweep { display: inline; animation: sweep 7s ease-in-out infinite; }
+    }
+    @keyframes sweep {
+      0% { transform: translateX(-220px); opacity: 0; }
+      18% { opacity: .62; }
+      72%, 100% { transform: translateX(1030px); opacity: 0; }
+    }
+  </style>
+  <g clip-path="url(#shape)">
+    <path fill="url(#wave)" d="M0 0h1000v42H0z"/>
+    <rect class="sweep" width="220" height="42" fill="url(#light)"/>
+  </g>
+</svg>
