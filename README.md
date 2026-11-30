@@ -74,4 +74,10 @@ Minha trilha vai de lógica, web e dados a projetos em Python, Engenharia de Sof
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/yurisampaio1905/) · [Instagram](https://www.instagram.com/yuri.xdk/) · [GitHub](https://github.com/Yuri-Dev1905)
+<p>
+  <a href="https://www.linkedin.com/in/yurisampaio1905/"><img src="./assets/icons/linkedin-mono.svg" width="91" height="32" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/instagram-mono.svg" width="101" height="32" alt="Instagram" /></a>
+  &nbsp;
+  <a href="https://github.com/Yuri-Dev1905"><img src="./assets/icons/github-mono.svg" width="85" height="32" alt="GitHub" /></a>
+</p>
