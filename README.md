@@ -27,7 +27,6 @@ Sou estudante de **Desenvolvimento de Sistemas** e quero dar mais atenção à *
   <img src="./assets/icons/VSCode-Dark.svg" width="27" height="27" alt="VS Code" />
 </p>
 
-Python · HTML · CSS · JavaScript · SQL (SQLite e MySQL) · Git · GitHub · VS Code
 
 ## Projetos
 
