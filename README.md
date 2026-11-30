@@ -1,5 +1,27 @@
 # Yuri Sampaio Ferreira
 
+```
+                 ::.':..'
+          :.::..';.'.:..+:..':.'
+      .:.  :...   ..'   ....  .:.;..
+    '. .:..:.    '.:.:    .:'...:...x.
+   :... .  . :: :: : '. '. .. ..:.:;.;;
+  ;. .' : :+;:: :. . .. .. . :. .:...::.;
+ ;+   1#8MM@###8X:1.''    +:X#888M#1r..:1+
+ :'  118#M88#@M#0M1x.   7XM80MM8#@8#11.+1:
+;.': .;08@88@#MM#M07 .. :18M#88##M08+.+':x.
+ ;117++xr17:XX7+x  . MM' .x+##0X1.+xr71:1:
+  ;.171r:r:   .:..:.M@8@:     .:7+7x1x0x:
+     +'  '.  ...  .@00##0:  :.. xx++'.
+        ;.:7+x:x17r0+1+x1770x0+11:;
+        ;::7..x::1..0'.x..1..0':x:+
+         ;.1+1x:x1r0x77+1+171r0x0+
+          +xr+7++7+7:10:101117117
+            r.'..+;.r:..'::.;.r
+                ;.x+::;:x+:
+                  1+7+:r1
+```
+
 Estudo **Desenvolvimento de Sistemas** e meu foco atual é **cibersegurança**, em especial segurança de aplicações. Quero aplicar o que aprendo para escrever código mais seguro, testar aplicações e documentar meus projetos.
 
 **Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Brasil.
@@ -53,43 +75,3 @@ Minha trilha vai de lógica, web e dados a projetos em Python, Engenharia de Sof
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/yurisampaio1905/) · [Instagram](https://www.instagram.com/yuri.xdk/) · [GitHub](https://github.com/Yuri-Dev1905)
-
-## Arte ASCII
-
-```
-                  ::.':..'
-              '''''''.::::::..
-           :.::..';.'.:..+:..':.'
-         ...  ..:  .:.  ..:  ... +.
-       .:.  :...   ..'   ....  .:.;..
-      .+ '..: : . . . : : '...:. . ::'
-     '. .:..:.    '.:.:    .:'...:...x.
-    '+  .:  ::  .: ..: .:  :' :.' ....1.
-    :... .  . :: :: : '. '. .. ..:.:;.;;
-   :+.::..::...:...:...:...:::'.:'.:.:;+:
-   ;. .' : :+;:: :. . .. .. . :. .:...::.;
-   ;;:  ++0x###01+ ::. ..  '..+71:::'.r+1;
-  ;+   1#8MM@###8X:1.''    +:X#888M#1r..:1+
-  :: ::08#M#M0MM8M8Xx . . 17#8@8M8M88#.;'7.
-  :'  118#M88#@M#0M1x.   7XM80MM8#@8#11.+1:
-  .. .+MMM@@MM###00#7:  .x8#8MM88MM@MX::::;
- ;.': .;08@88@#MM#M07 .. :18M#88##M08+.+':x.
- ..1x7+x:+#8#M8#M8X+..#M.1:#080M#0M01x17x:+;
-  ;117++xr17:XX7+x  . MM' .x+##0X1.+xr71:1:
-  :.1x+011x. .. :.  :#0M. .. ': .:+017rx+:;
-   ;.171r:r:   .:..:.M@8@:     .:7+7x1x0x:
-    ;.'r7:+x : . .' .M880. . .':.:+r70+r;
-      +'  '.  ...  .@00##0:  :.. xx++'.
-        ;+  .:::   .@81M08:.'  ...+.;
-         ;.:7+x:x17r0+1+x1770x0+11:;
-         ;::7..x::1..0'.x..1..0':x:+
-          ;.x':0.:x..1::7..1:.7..7+
-          ;.1+1x:x1r0x77+1+171r0x0+
-           ;0':1.'x..7:.0':1.'x..7+
-           +xr+7++7+7:10:101117117
-            ;:.:+'.+....::.::'.;.
-             r.'..+;.r:..'::.;.r
-               ;1::'+'r:;.:.:+
-                 ;.x+::;:x+:
-                   1+7+:r1
-```
