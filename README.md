@@ -5,6 +5,7 @@
 <p align="center">
   <strong>
     <a href="#sobre-mim">Sobre mim</a> ·
+    <a href="#kivo-digital">Kivo Digital</a> ·
     <a href="#projetos">Projetos</a> ·
     <a href="#tecnologias">Tecnologias</a> ·
     <a href="#aprendizado">Aprendizado</a> ·
@@ -22,6 +23,16 @@ Sou o **Yuri**, estudante de **Desenvolvimento de Sistemas**, com interesse em *
 | **Instituição** | Centro Paula Souza |
 | **Escola** | ETEC Vereador Valdivino Marcusso |
 | **Curso** | Desenvolvimento de Sistemas |
+
+## Kivo Digital
+
+Trabalho na **Kivo Digital** com [Paulo Gabriel](https://github.com/pgabriel-dev). A Kivo cria soluções digitais para pequenos negócios:
+
+- **Sites e landing pages** para apresentar empresas, cardápios e catálogos.
+- **Plaquinhas NFC** para facilitar o acesso a contatos, links e avaliações.
+- **Sistemas simples** para rotinas como cadastro, agendamento e relatórios.
+
+[Acompanhar a Kivo Digital](https://www.instagram.com/kivodigital_/)
 
 ## Projetos
 
