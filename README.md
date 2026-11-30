@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/profile-name-wave.svg" width="100%" alt="Yuri Sampaio Ferreira" />
+  <img src="./assets/profile-name-wave.svg" width="100%" alt="Yuri Ferreira" />
 </h1>
 
 <p align="center"><strong>Desenvolvimento de Sistemas</strong> · Interesse em cibersegurança</p>
