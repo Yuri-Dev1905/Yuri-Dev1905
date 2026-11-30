@@ -1,6 +1,16 @@
-# Yuri Sampaio Ferreira
+<h1 align="center">Yuri Sampaio Ferreira</h1>
 
-Estudo **Desenvolvimento de Sistemas** com foco em **cibersegurança**, especialmente em segurança de aplicações. Nos meus projetos, pratico desenvolvimento seguro, testes e documentação.
+<p align="center"><strong>Cibersegurança</strong> · Segurança de aplicações</p>
+
+<p align="center">
+  <a href="#projetos">Projetos</a> ·
+  <a href="#kivo-digital">Kivo Digital</a> ·
+  <a href="#contato">Contato</a>
+</p>
+
+## Sobre mim
+
+Sou estudante de **Desenvolvimento de Sistemas**. Nos meus projetos, pratico desenvolvimento seguro, testes automatizados e documentação.
 
 **Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Brasil.
 
@@ -48,14 +58,14 @@ Trabalho na **Kivo Digital** com mais dois amigos, criando soluções digitais p
 
 [Acompanhar a Kivo Digital](https://www.instagram.com/kivodigital_/)
 
-## Aprendizado
+## O que estou estudando
 
 - **Segurança web** — validação de entradas, autenticação e controle de acesso.
 - **Redes e Linux** — fundamentos de TCP/IP, permissões e leitura de logs.
 - **Python** — automação, análise de logs e prática de lógica.
 - **Desenvolvimento web e dados** — interações em JavaScript, modelagem e consultas SQL.
 
-Minha trilha vai de lógica, web e dados a projetos em Python, Engenharia de Software e cibersegurança. Busco construir uma base para planejar, desenvolver, testar e melhorar sistemas. Na prática, estudo, implemento, testo, reviso e documento o que construo.
+Quero consolidar minha base em Engenharia de Software e aplicar segurança desde o início de cada projeto.
 
 ## Contato
 
