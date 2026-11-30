@@ -25,7 +25,7 @@ Acredito que desenvolver software vai além de escrever código: é construir so
 Atualmente, estou consolidando meus conhecimentos em programação, bancos de dados e desenvolvimento web, enquanto exploro os fundamentos da segurança de aplicações.
 
 ```yaml
-name: Yuri Sampaio Ferreira
+name: Yuri Ferreira
 education: Desenvolvimento de Sistemas
 institution: ETEC Vereador Valdivino Marcusso
 interests:
