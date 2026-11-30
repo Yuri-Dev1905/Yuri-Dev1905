@@ -65,4 +65,8 @@ Minha trilha vai de lógica, web e dados a projetos em Python, Engenharia de Sof
   <a href="https://www.instagram.com/yuri.xdk/"><img src="./assets/icons/instagram-mono.svg" width="101" height="32" alt="Instagram" /></a>
   &nbsp;
   <a href="https://github.com/Yuri-Dev1905"><img src="./assets/icons/github-mono.svg" width="85" height="32" alt="GitHub" /></a>
+  &nbsp;
+  <a href="mailto:yurisampaioferreira2010@gmail.com"><img src="./assets/icons/gmail-mono.svg" width="79" height="32" alt="Gmail" /></a>
+  &nbsp;
+  <a href="mailto:yuri.ferreira10@aluno.cps.sp.gov.br"><img src="./assets/icons/outlook-mono.svg" width="89" height="32" alt="Outlook" /></a>
 </p>
