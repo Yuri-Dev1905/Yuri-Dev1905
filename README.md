@@ -1,6 +1,6 @@
-<img align="right" src="./assets/skull-ascii.svg" width="118" alt="Caveira em ASCII formada por zeros, uns e símbolos." />
-
 # Yuri Sampaio Ferreira
+
+<img align="right" src="./assets/binary-skull.svg" width="130" alt="Caveira em ASCII formada por zeros, uns e símbolos." />
 
 Estudo **Desenvolvimento de Sistemas** e meu foco atual é **cibersegurança**, em especial segurança de aplicações. Quero aplicar o que aprendo para escrever código mais seguro, testar aplicações e documentar meus projetos.
 
