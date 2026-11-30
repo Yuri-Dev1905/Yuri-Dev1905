@@ -1,4 +1,6 @@
-<h1 align="center">Yuri Sampaio Ferreira</h1>
+<h1 align="center">
+  <img src="./assets/profile-wave.svg" width="100%" alt="Yuri Sampaio Ferreira. Software Development · Cybersecurity Studies." />
+</h1>
 
 <p align="center">Desenvolvimento de Sistemas · <strong>Interesse em cibersegurança</strong></p>
 
