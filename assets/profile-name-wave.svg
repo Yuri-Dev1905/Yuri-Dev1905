@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
-  <title id="title">Yuri Sampaio Ferreira</title>
+  <title id="title">Yuri Ferreira</title>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2=".5">
       <stop stop-color="#101b29"/>
@@ -31,7 +31,7 @@
     <path class="front" fill="#083245" fill-opacity=".63" d="M-200 169C67 129 232 211 445 190S817 102 1072 138 1306 164 1400 151V260H-200Z"/>
     <path class="back" fill="none" stroke="#8feaff" stroke-opacity=".42" stroke-width="1.5" d="M-200 145C66 87 233 177 464 168S883 64 1083 104 1300 135 1400 120"/>
     <rect width="1200" height="240" fill="#091421" fill-opacity=".19"/>
-    <text x="600" y="124" dominant-baseline="middle" text-anchor="middle" fill="#f5fbff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="73" font-weight="700" letter-spacing="-1.9">Yuri Sampaio Ferreira</text>
+    <text x="600" y="124" dominant-baseline="middle" text-anchor="middle" fill="#f5fbff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="73" font-weight="700" letter-spacing="-1.9">Yuri Ferreira</text>
   </g>
   <rect x="1" y="1" width="1198" height="238" rx="16" fill="none" stroke="#367288" stroke-opacity=".8" stroke-width="2"/>
 </svg>
