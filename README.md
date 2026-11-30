@@ -1,30 +1,23 @@
 # Yuri Sampaio Ferreira
 
-```
-                 ::.':..'
-          :.::..';.'.:..+:..':.'
-      .:.  :...   ..'   ....  .:.;..
-    '. .:..:.    '.:.:    .:'...:...x.
-   :... .  . :: :: : '. '. .. ..:.:;.;;
-  ;. .' : :+;:: :. . .. .. . :. .:...::.;
- ;+   1#8MM@###8X:1.''    +:X#888M#1r..:1+
- :'  118#M88#@M#0M1x.   7XM80MM8#@8#11.+1:
-;.': .;08@88@#MM#M07 .. :18M#88##M08+.+':x.
- ;117++xr17:XX7+x  . MM' .x+##0X1.+xr71:1:
-  ;.171r:r:   .:..:.M@8@:     .:7+7x1x0x:
-     +'  '.  ...  .@00##0:  :.. xx++'.
-        ;.:7+x:x17r0+1+x1770x0+11:;
-        ;::7..x::1..0'.x..1..0':x:+
-         ;.1+1x:x1r0x77+1+171r0x0+
-          +xr+7++7+7:10:101117117
-            r.'..+;.r:..'::.;.r
-                ;.x+::;:x+:
-                  1+7+:r1
-```
-
-Estudo **Desenvolvimento de Sistemas** e meu foco atual é **cibersegurança**, em especial segurança de aplicações. Quero aplicar o que aprendo para escrever código mais seguro, testar aplicações e documentar meus projetos.
+Estudo **Desenvolvimento de Sistemas** com foco em **cibersegurança**, especialmente em segurança de aplicações. Nos meus projetos, pratico desenvolvimento seguro, testes e documentação.
 
 **Formação** · ETEC Vereador Valdivino Marcusso, Centro Paula Souza, Brasil.
+
+## Tecnologias e ferramentas
+
+<p>
+  <img src="./assets/icons/Python-Dark.svg" width="27" height="27" alt="Python" />
+  <img src="./assets/icons/HTML.svg" width="27" height="27" alt="HTML" />
+  <img src="./assets/icons/CSS.svg" width="27" height="27" alt="CSS" />
+  <img src="./assets/icons/JavaScript.svg" width="27" height="27" alt="JavaScript" />
+  <img src="./assets/icons/MySQL-Dark.svg" width="27" height="27" alt="MySQL" />
+  <img src="./assets/icons/Git.svg" width="27" height="27" alt="Git" />
+  <img src="./assets/icons/Github-Dark.svg" width="27" height="27" alt="GitHub" />
+  <img src="./assets/icons/VSCode-Dark.svg" width="27" height="27" alt="VS Code" />
+</p>
+
+Python · HTML · CSS · JavaScript · SQL (SQLite e MySQL) · Git · GitHub · VS Code
 
 ## Projetos
 
@@ -54,14 +47,6 @@ Trabalho na **Kivo Digital** com mais dois amigos, criando soluções digitais p
 - **Sistemas simples** para rotinas como cadastro, agendamento e relatórios.
 
 [Acompanhar a Kivo Digital](https://www.instagram.com/kivodigital_/)
-
-## Tecnologias
-
-| Área | Tecnologias |
-| --- | --- |
-| Desenvolvimento | Python, HTML, CSS e JavaScript |
-| Banco de dados | SQL, SQLite e MySQL |
-| Ferramentas | Git, GitHub e VS Code |
 
 ## Aprendizado
 
