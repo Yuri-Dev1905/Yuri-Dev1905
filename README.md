@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-terminal.svg" width="900" alt="Yuri Sampaio Ferreira, estudante de Desenvolvimento de Sistemas com foco em cibersegurança." />
+  <img src="./assets/profile-terminal.svg?v=2" width="900" alt="Yuri Sampaio Ferreira, estudante de Desenvolvimento de Sistemas com foco em cibersegurança." />
 </p>
 
 <p align="center">
